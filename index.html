@@ -1,0 +1,380 @@
+<nav>
+  <div class="logo">🇮🇩 Indonesia Tourism</div>
+
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#map">Map</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Tourist Attractions in Indonesia</h1>
+  <p>Explore Indonesia's Most Beautiful Destinations</p>
+</header>
+
+<!-- SLIDESHOW -->
+
+<div class="slideshow-container">
+
+  <div class="slide">
+    <img src="https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?crop=entropy&cs=srgb&fm=jpg&q=85">
+  </div>
+
+  <div class="slide">
+    <img src="https://images.unsplash.com/photo-1703769605314-18648cfc3428?crop=entropy&cs=srgb&fm=jpg&q=85">
+  </div>
+
+  <div class="slide">
+    <img src="https://images.unsplash.com/photo-1649728424554-55f112320480?crop=entropy&cs=srgb&fm=jpg&q=85">
+  </div>
+
+</div>
+
+<!-- SEARCH -->
+
+<div class="search-box">
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search tourist attractions..."
+  >
+</div>
+
+<!-- FILTER -->
+
+<div class="filter">
+
+  <button onclick="filterCards('all')">
+    All
+  </button>
+
+  <button onclick="filterCards('beach')">
+    Beach 🌴
+  </button>
+
+  <button onclick="filterCards('nature')">
+    Nature 🌋
+  </button>
+
+  <button onclick="filterCards('culture')">
+    Culture 🏛️
+  </button>
+
+</div>
+
+<!-- DESTINATIONS -->
+
+<section id="destinations" class="container">
+
+  <!-- BALI -->
+
+  <div class="card" data-category="beach">
+
+    <img src="https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Bali</h2>
+
+      <p>
+        <b>Location:</b>
+        Bali Province, Indonesia
+      </p>
+
+      <p>
+        Bali is Indonesia's most famous tourist destination,
+        known for its stunning beaches, rich culture,
+        beautiful temples, vibrant nightlife, and breathtaking
+        natural scenery.
+      </p>
+
+      <button onclick="goToMap('Bali Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- RAJA AMPAT -->
+
+  <div class="card" data-category="beach">
+
+    <img src="https://images.unsplash.com/photo-1703769605314-18648cfc3428?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Raja Ampat</h2>
+
+      <p>
+        <b>Location:</b>
+        Southwest Papua, Indonesia
+      </p>
+
+      <p>
+        Raja Ampat is a paradise of islands and crystal-clear
+        waters, famous for its incredible marine biodiversity,
+        colorful coral reefs, and world-class diving spots.
+      </p>
+
+      <button onclick="goToMap('Raja Ampat Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- BOROBUDUR -->
+
+  <div class="card" data-category="culture">
+
+    <img src="https://images.unsplash.com/photo-1780748800204-1c2d9be3976d?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Borobudur Temple</h2>
+
+      <p>
+        <b>Location:</b>
+        Magelang, Central Java, Indonesia
+      </p>
+
+      <p>
+        Borobudur is the largest Buddhist temple in the world
+        and a UNESCO World Heritage Site, attracting millions
+        of visitors every year.
+      </p>
+
+      <button onclick="goToMap('Borobudur Temple Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- BROMO -->
+
+  <div class="card" data-category="nature">
+
+    <img src="https://images.unsplash.com/photo-1649728424554-55f112320480?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Mount Bromo</h2>
+
+      <p>
+        <b>Location:</b>
+        East Java, Indonesia
+      </p>
+
+      <p>
+        Mount Bromo is one of Indonesia's most iconic volcanoes,
+        famous for spectacular sunrise views, the Sea of Sand,
+        and dramatic volcanic landscapes.
+      </p>
+
+      <button onclick="goToMap('Mount Bromo Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- LABUAN BAJO -->
+
+  <div class="card" data-category="beach">
+
+    <img src="https://images.unsplash.com/photo-1736477100722-fe2f1ab649ac?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Labuan Bajo</h2>
+
+      <p>
+        <b>Location:</b>
+        East Nusa Tenggara, Indonesia
+      </p>
+
+      <p>
+        Labuan Bajo is the gateway to Komodo National Park and
+        offers beautiful islands, pink beaches, crystal-clear
+        waters, and unforgettable sunsets.
+      </p>
+
+      <button onclick="goToMap('Labuan Bajo Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- LAKE TOBA -->
+
+  <div class="card" data-category="nature">
+
+    <img src="https://images.unsplash.com/photo-1701697627581-bb7b0d127895?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Lake Toba</h2>
+
+      <p>
+        <b>Location:</b>
+        North Sumatra, Indonesia
+      </p>
+
+      <p>
+        Lake Toba is the largest volcanic lake in Southeast Asia,
+        offering stunning landscapes, cool weather, and rich
+        Batak cultural heritage.
+      </p>
+
+      <button onclick="goToMap('Lake Toba Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- KAWAH IJEN -->
+
+  <div class="card" data-category="nature">
+
+    <img src="https://images.unsplash.com/photo-1779320479052-6655e6ad127e?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Kawah Ijen</h2>
+
+      <p>
+        <b>Location:</b>
+        Banyuwangi, East Java, Indonesia
+      </p>
+
+      <p>
+        Kawah Ijen is famous for its turquoise crater lake and
+        rare blue fire phenomenon that attracts adventurers and
+        photographers from around the world.
+      </p>
+
+      <button onclick="goToMap('Kawah Ijen Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- LAWANG SEWU -->
+
+  <div class="card" data-category="culture">
+
+    <img src="https://images.unsplash.com/photo-1651890053473-b25f7e1672dd?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Lawang Sewu</h2>
+
+      <p>
+        <b>Location:</b>
+        Semarang, Central Java, Indonesia
+      </p>
+
+      <p>
+        Lawang Sewu is a historic colonial-era landmark known
+        for its magnificent architecture, rich history, and
+        iconic thousand-door design.
+      </p>
+
+      <button onclick="goToMap('Lawang Sewu Semarang Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- PAPANDAYAN -->
+
+  <div class="card" data-category="nature">
+
+    <img src="https://images.unsplash.com/photo-1621262036606-40f341c492f9?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Mount Papandayan</h2>
+
+      <p>
+        <b>Location:</b>
+        Garut, West Java, Indonesia
+      </p>
+
+      <p>
+        Mount Papandayan is popular for its active craters,
+        Edelweiss fields, scenic hiking trails, and beautiful
+        mountain landscapes.
+      </p>
+
+      <button onclick="goToMap('Mount Papandayan Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- TANGKUBAN PERAHU -->
+
+  <div class="card" data-category="nature">
+
+    <img src="https://images.unsplash.com/photo-1625670337581-926aff02c21f?crop=entropy&cs=srgb&fm=jpg&q=85">
+
+    <div class="content">
+
+      <h2>Tangkuban Perahu</h2>
+
+      <p>
+        <b>Location:</b>
+        Lembang, West Java, Indonesia
+      </p>
+
+      <p>
+        Tangkuban Perahu is a famous volcano in West Java known
+        for its large crater, cool mountain climate, and
+        legendary folklore.
+      </p>
+
+      <button onclick="goToMap('Tangkuban Perahu Indonesia')">
+        View on Map
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MAP -->
+
+<section id="map">
+
+  <h2>Tourist Location Map</h2>
+
+  <iframe
+    id="touristMap"
+    src="https://www.google.com/maps?q=Bali+Indonesia&output=embed">
+  </iframe>
+
+</section>
+
+<!-- BACK TO TOP -->
+
+<button id="backToTop">
+  ↑
+</button>
